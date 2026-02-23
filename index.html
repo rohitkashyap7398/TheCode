@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Code Spark – Ignite Your Coding Journey</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Clash+Display:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div id="topbar">
+  <div class="tb-left">
+    <a href="tel:+911111222333">📞 +91-1111-222-333</a>
+    <a href="mailto:thecodespark@gmail.com">✉ thecodespark@gmail.com</a>
+  </div>
+  <div class="tb-right">
+    <div class="tb-socials">
+      <a href="#">📘</a><a href="#">🐦</a><a href="#">📸</a><a href="#">💼</a><a href="#">▶️</a>
+    </div>
+    <button class="tb-btn" onclick="gotoS('contact')">↓ Download Brochure</button>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-wrap">
+    <a class="logo" href="#hero">
+      <div class="logo-icon">⚡</div>
+      <span>The Code<span class="sp"> Spark</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#hero" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#programs">Courses</a>
+      <a href="#tech">Technologies</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="nav-cta">Register Now →</a>
+    </div>
+    <button class="ham" onclick="toggleM()">☰</button>
+    <div class="progress-bar" id="spbar"></div>
+  </div>
+  <div id="mob">
+    <a href="#hero" onclick="closeM()">🏠 Home</a>
+    <a href="#about" onclick="closeM()">ℹ️ About</a>
+    <a href="#programs" onclick="closeM()">🎓 Courses</a>
+    <a href="#tech" onclick="closeM()">⚙️ Technologies</a>
+    <a href="#faq" onclick="closeM()">❓ FAQ</a>
+    <a href="#contact" onclick="closeM()">📞 Contact</a>
+    <a href="#contact" onclick="closeM()" class="mc">✍️ Register Now</a>
+  </div>
+</nav>
+
+<!-- TICKER -->
+<div id="ticker">
+  <div class="t-track">
+    <div class="t-item"><span class="t-dot"></span>🐍 Python Full Stack</div>
+    <div class="t-item"><span class="t-dot"></span>☕ Java Full Stack</div>
+    <div class="t-item"><span class="t-dot"></span>⚛️ MERN Stack</div>
+    <div class="t-item"><span class="t-dot"></span>🌐 PHP Laravel</div>
+    <div class="t-item"><span class="t-dot"></span>📱 Flutter Development</div>
+    <div class="t-item"><span class="t-dot"></span>🔷 .NET Full Stack</div>
+    <div class="t-item"><span class="t-dot"></span>📊 Data Analytics</div>
+    <div class="t-item"><span class="t-dot"></span>🤖 Machine Learning</div>
+    <div class="t-item"><span class="t-dot"></span>🛡️ Cybersecurity</div>
+    <div class="t-item"><span class="t-dot"></span>🎨 UI/UX Design</div>
+    <div class="t-item"><span class="t-dot"></span>🐍 Python Full Stack</div>
+    <div class="t-item"><span class="t-dot"></span>☕ Java Full Stack</div>
+    <div class="t-item"><span class="t-dot"></span>⚛️ MERN Stack</div>
+    <div class="t-item"><span class="t-dot"></span>🌐 PHP Laravel</div>
+    <div class="t-item"><span class="t-dot"></span>📱 Flutter Development</div>
+    <div class="t-item"><span class="t-dot"></span>🔷 .NET Full Stack</div>
+    <div class="t-item"><span class="t-dot"></span>📊 Data Analytics</div>
+    <div class="t-item"><span class="t-dot"></span>🤖 Machine Learning</div>
+    <div class="t-item"><span class="t-dot"></span>🛡️ Cybersecurity</div>
+    <div class="t-item"><span class="t-dot"></span>🎨 UI/UX Design</div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow1"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-inner">
+    <div class="from-left">
+      <div class="hero-tag">⚡ Best Summer Training · Lucknow</div>
+      <h1 class="hero-title">
+        Ignite Your<br/>
+        <span class="grad">Coding Journey</span>
+        with The Code Spark
+      </h1>
+      <p class="hero-desc">Industry-focused training with live projects in Python, Java, PHP, MERN, Android & ASP.NET. Build real skills. Get real placement support.</p>
+      <div class="hero-btns">
+        <a href="#programs" class="btn-primary">🚀 Explore Courses</a>
+        <a href="#contact" class="btn-outline">📝 Register Now</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hst-num">500+</div>
+          <div class="hst-lbl">Students Trained</div>
+        </div>
+        <div>
+          <div class="hst-num">95%</div>
+          <div class="hst-lbl">Placement Rate</div>
+        </div>
+        <div>
+          <div class="hst-num">5+</div>
+          <div class="hst-lbl">Years Experience</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual from-right d2">
+      <div class="code-window">
+        <div class="cw-header">
+          <div class="cw-dot r"></div>
+          <div class="cw-dot y"></div>
+          <div class="cw-dot g"></div>
+          <span class="cw-title">main.py — The Code Spark</span>
+        </div>
+        <div class="cw-body">
+          <div class="code-line"><span class="ln">1</span><span class="cm"># 🚀 Your journey starts here</span></div>
+          <div class="code-line"><span class="ln">2</span><span class="kw">from</span> <span class="fn">code_spark</span> <span class="kw">import</span> <span class="or">Career</span></div>
+          <div class="code-line"><span class="ln">3</span>&nbsp;</div>
+          <div class="code-line"><span class="ln">4</span><span class="kw">def</span> <span class="fn">transform</span>(student):</div>
+          <div class="code-line"><span class="ln">5</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="fn">career</span> = <span class="or">Career</span>(student)</div>
+          <div class="code-line"><span class="ln">6</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="fn">career</span>.<span class="fn">add_skills</span>([</div>
+          <div class="code-line"><span class="ln">7</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"Python"</span>, <span class="str">"MERN"</span>, <span class="str">"Java"</span></div>
+          <div class="code-line"><span class="ln">8</span>&nbsp;&nbsp;&nbsp;&nbsp;])</div>
+          <div class="code-line"><span class="ln">9</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="fn">career</span>.<span class="fn">placement_support</span> = <span class="num">True</span></div>
+          <div class="code-line"><span class="ln">10</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">return</span> <span class="fn">career</span>.<span class="fn">get_dream_job</span>()</div>
+          <div class="code-line"><span class="ln">11</span>&nbsp;</div>
+          <div class="code-line"><span class="ln">12</span><span class="cm"># Output: ✅ Placement Secured!</span></div>
+        </div>
+      </div>
+      <div class="floating-cards">
+        <div class="fcard2">
+          <div class="fc2-icon">🏆</div>
+          <div><div class="fc2-label">PLACEMENT RATE</div><div class="fc2-val">95%</div></div>
+        </div>
+        <div class="fcard2">
+          <div class="fc2-icon">👨‍💻</div>
+          <div><div class="fc2-label">STUDENTS TRAINED</div><div class="fc2-val">500+</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="stats" style="padding:48px 0">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-c pop"><span class="stat-n" data-t="500">0</span>+<div class="stat-l">Students Trained</div></div>
+      <div class="stat-c pop d2"><span class="stat-n" data-t="50">0</span>+<div class="stat-l">Projects Delivered</div></div>
+      <div class="stat-c pop d3"><span class="stat-n" data-t="95">0</span>%<div class="stat-l">Placement Rate</div></div>
+      <div class="stat-c pop d4"><span class="stat-n" data-t="5">0</span>+<div class="stat-l">Years Experience</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-badge">About Us</div>
+      <h2 class="sec-title">About <span class="hl">The Code Spark</span></h2>
+      <div class="sec-line"></div>
+      <p class="sec-desc">A registered Private Limited Company in Lucknow, dedicated to transforming aspiring developers into industry-ready professionals.</p>
+    </div>
+    <div class="about-grid">
+      <div class="from-left">
+        <div class="about-img-wrap">
+          <img class="about-img" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800" alt="Team"/>
+          <div class="about-badge-float"><div class="ab-n">5+</div><div class="ab-l">Years of Excellence</div></div>
+        </div>
+      </div>
+      <div class="from-right d2">
+        <div class="about-content">
+          <h3>Why Choose The Code Spark?</h3>
+          <p>We are not just another training institute — we are your career transformation partner. Our programs are meticulously designed by industry veterans with real-world experience.</p>
+          <p>With state-of-the-art infrastructure and a proven track record of successful placements, we are Lucknow's most trusted name in IT training.</p>
+          <ul class="chk-list">
+            <li><span class="chk">✓</span>Industry-relevant curriculum updated quarterly based on market demands</li>
+            <li><span class="chk">✓</span>One-on-one mentorship sessions with industry experts & career counselors</li>
+            <li><span class="chk">✓</span>Modern labs with latest software and tools used in the industry</li>
+            <li><span class="chk">✓</span>Lifetime access to learning resources and alumni community support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- CEO SECTION -->
+    <div class="ceo-section reveal">
+      <div class="ceo-inner">
+        <div class="ceo-img-col">
+          <img id="ceo-photo"
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='500' viewBox='0 0 400 500'%3E%3Crect width='400' height='500' fill='%230D1120'/%3E%3Ccircle cx='200' cy='185' r='75' fill='%231E2740'/%3E%3Crect x='100' y='290' width='200' height='210' rx='100' fill='%231E2740'/%3E%3Ctext x='200' y='210' text-anchor='middle' fill='%23FF5C1A' font-size='64' font-family='Arial'%3E👤%3C/text%3E%3Ctext x='200' y='420' text-anchor='middle' fill='%237C8DB5' font-size='13' font-family='Arial'%3EHover %26 click to upload%3C/text%3E%3C/svg%3E"
+            alt="Mr. Rohit Kashyap – CEO & Founder"/>
+          <input type="file" id="ceo-file-input" accept="image/*"/>
+          <button class="ceo-upload-btn" onclick="document.getElementById('ceo-file-input').click()">📷 Change Photo</button>
+        </div>
+        <div class="ceo-content">
+          <div class="ceo-corner-deco"></div>
+          <div class="ceo-tag">⚡ Meet Our Leader</div>
+          <div class="ceo-name">Mr. Rohit Kashyap</div>
+          <div class="ceo-title">Founder & CEO — The Code Spark Pvt. Ltd.</div>
+          <div class="ceo-quote">
+            <p>Our mission is simple — to bridge the gap between education and industry. Every student who walks through our doors deserves a real shot at a successful tech career, and we make sure they get it.</p>
+          </div>
+          <div class="ceo-stats">
+            <div><div class="ceo-stat-n">5+</div><div class="ceo-stat-l">Years Leading</div></div>
+            <div><div class="ceo-stat-n">500+</div><div class="ceo-stat-l">Lives Transformed</div></div>
+            <div><div class="ceo-stat-n">50+</div><div class="ceo-stat-l">Industry Partners</div></div>
+          </div>
+          <div class="ceo-socials">
+            <span class="ceo-social-label">Connect:</span>
+            <a href="#" class="ceo-soc-btn" title="LinkedIn">💼</a>
+            <a href="#" class="ceo-soc-btn" title="Twitter">🐦</a>
+            <a href="#" class="ceo-soc-btn" title="Instagram">📸</a>
+            <a href="mailto:rohit@thecodespark.com" class="ceo-soc-btn" title="Email">✉️</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feats" style="margin-top:48px">
+      <div class="fc reveal d1"><div class="fi">🏆</div><h4>Industry Experts</h4><p>Learn from professionals with 10+ years of experience in top tech companies</p></div>
+      <div class="fc reveal d2"><div class="fi">👥</div><h4>500+ Students</h4><p>Successfully trained and placed in TCS, Infosys, Wipro and startups</p></div>
+      <div class="fc reveal d3"><div class="fi">💼</div><h4>Live Projects</h4><p>Work on 5+ real-world projects during training to build your portfolio</p></div>
+      <div class="fc reveal d4"><div class="fi">🎯</div><h4>100% Placement</h4><p>Dedicated placement cell with interview prep and resume building</p></div>
+      <div class="fc reveal d1"><div class="fi">📚</div><h4>Updated Curriculum</h4><p>Course content aligned with latest industry trends and technologies</p></div>
+      <div class="fc reveal d2"><div class="fi">📈</div><h4>Career Growth</h4><p>Continuous learning support and alumni network for career advancement</p></div>
+      <div class="fc reveal d3"><div class="fi">🕐</div><h4>Flexible Batches</h4><p>Weekend and weekday batches available to suit your schedule</p></div>
+      <div class="fc reveal d4"><div class="fi">🛡️</div><h4>Certified Training</h4><p>Get industry-recognized certificates upon successful completion</p></div>
+    </div>
+
+    <!-- ══ CEO SECTION ══ -->
+    <div class="ceo-wrap reveal" style="margin-top:80px">
+      <div style="text-align:center;margin-bottom:48px">
+        <div class="sec-badge">👑 Leadership</div>
+        <h2 class="sec-title" style="margin-bottom:0">Meet Our <span class="hl">Visionary Founder</span></h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="ceo-card">
+        <!-- LEFT: Photo -->
+        <div class="ceo-photo-col">
+          <div class="ceo-photo-frame">
+            <div class="ceo-photo-glow"></div>
+            <div class="ceo-photo-wrap" id="ceoPhotoWrap">
+              <img id="ceoImg"
+                src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMjAiIGhlaWdodD0iNDAwIiB2aWV3Qm94PSIwIDAgMzIwIDQwMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3R5bGU9InN0b3AtY29sb3I6IzFBMjAzNSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiMwRDExMjAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3R5bGU9InN0b3AtY29sb3I6IzJhMzQ1NSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiMxZTI3NDAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIzMjAiIGhlaWdodD0iNDAwIiBmaWxsPSJ1cmwoI2JnKSIvPgogIDxjaXJjbGUgY3g9IjE2MCIgY3k9IjE0MCIgcj0iNzUiIGZpbGw9InVybCgjYmQpIi8+CiAgPGVsbGlwc2UgY3g9IjE2MCIgY3k9IjQwMCIgcng9IjE1MCIgcnk9IjEzMCIgZmlsbD0idXJsKCNiZCkiLz4KICA8dGV4dCB4PSIxNjAiIHk9IjI2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI0ZGNUMxQSIgZm9udC1zaXplPSIxMyIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgb3BhY2l0eT0iMC43Ij5Nci4gUm9oaXQgS2FzaHlhcDwvdGV4dD4KICA8dGV4dCB4PSIxNjAiIHk9IjI4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzdDOERCNSIgZm9udC1zaXplPSIxMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSI+SG92ZXIgJmFtcDsgY2xpY2sgdG8gdXBsb2FkIHBob3RvPC90ZXh0Pgo8L3N2Zz4="
+                alt="Mr. Rohit Kashyap"
+                style="width:100%;height:100%;object-fit:cover;border-radius:16px;display:block;"
+              />
+            </div>
+            <div class="ceo-photo-overlay">
+              <label for="ceoUpload" class="ceo-upload-btn" title="Upload CEO Photo">
+                📷 Update Photo
+              </label>
+              <input type="file" id="ceoUpload" accept="image/*" style="display:none" onchange="loadCEOPhoto(this)"/>
+            </div>
+            <div class="ceo-photo-badge">⚡ Founder & CEO</div>
+            <div class="ceo-corner-tl"></div>
+            <div class="ceo-corner-br"></div>
+          </div>
+          <div class="ceo-socials">
+            <a href="#" class="ceo-soc" title="LinkedIn">💼</a>
+            <a href="#" class="ceo-soc" title="Twitter">🐦</a>
+            <a href="#" class="ceo-soc" title="Instagram">📸</a>
+            <a href="#" class="ceo-soc" title="YouTube">▶️</a>
+          </div>
+        </div>
+
+        <!-- RIGHT: Info -->
+        <div class="ceo-info-col">
+          <div class="ceo-info-top">
+            <div class="ceo-name-block">
+              <h2 class="ceo-name">Mr. Rohit Kashyap</h2>
+              <div class="ceo-designation">Founder & CEO — The Code Spark Pvt. Ltd.</div>
+              <div class="ceo-location">📍 Lucknow, Uttar Pradesh</div>
+            </div>
+          </div>
+
+          <blockquote class="ceo-quote">
+            <div class="ceo-qmark">"</div>
+            My vision is simple — to bridge the gap between education and industry. Every student who walks through our doors deserves a real career, not just a certificate. At The Code Spark, we don't just teach code, we build futures.
+          </blockquote>
+
+          <p class="ceo-bio">
+            With a passion for technology and education, Mr. Rohit Kashyap founded The Code Spark with a singular mission — to make quality IT training accessible to every aspiring developer in Lucknow and beyond. His hands-on mentorship approach and deep industry connections have helped <strong style="color:var(--orange)">500+ students</strong> land their dream jobs at top companies.
+          </p>
+
+          <div class="ceo-stats-row">
+            <div class="ceo-stat">
+              <div class="ceo-stat-n">500+</div>
+              <div class="ceo-stat-l">Lives Transformed</div>
+            </div>
+            <div class="ceo-stat">
+              <div class="ceo-stat-n">5+</div>
+              <div class="ceo-stat-l">Years Leading</div>
+            </div>
+            <div class="ceo-stat">
+              <div class="ceo-stat-n">10+</div>
+              <div class="ceo-stat-l">Tech Domains</div>
+            </div>
+          </div>
+
+          <div class="ceo-expertise-label">Expertise</div>
+          <div class="ceo-skills">
+            <span class="ceo-skill">🚀 Full Stack Dev</span>
+            <span class="ceo-skill">🤖 AI & ML</span>
+            <span class="ceo-skill">💼 Career Mentorship</span>
+            <span class="ceo-skill">🏗️ EdTech</span>
+            <span class="ceo-skill">📊 Data Science</span>
+            <span class="ceo-skill">☁️ Cloud & DevOps</span>
+          </div>
+
+          <a href="#contact" class="btn-primary" style="margin-top:28px;display:inline-flex">
+            📞 Connect with Mr. Kashyap
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-badge">Our Edge</div>
+      <h2 class="sec-title">Why <span class="hl">Choose Us?</span></h2>
+      <div class="sec-line"></div>
+      <p class="sec-desc">We don't just teach code — we transform careers. Here's what makes us different.</p>
+    </div>
+    <div class="why-grid">
+      <div class="wc from-left">
+        <div class="wn">01</div>
+        <div class="wi">🚀</div>
+        <h3>Career Acceleration</h3>
+        <p>Fast-track your career with our industry-aligned curriculum. Our students land jobs 3× faster than traditional learners.</p>
+        <div class="wab"></div>
+      </div>
+      <div class="wc reveal d2">
+        <div class="wn">02</div>
+        <div class="wi">❤️</div>
+        <h3>Personalized Mentorship</h3>
+        <p>Get dedicated one-on-one guidance from industry veterans. We care about your success and provide continuous support.</p>
+        <div class="wab"></div>
+      </div>
+      <div class="wc from-right d3">
+        <div class="wn">03</div>
+        <div class="wi">⚡</div>
+        <h3>Hands-On Learning</h3>
+        <p>Learn by doing with real-world projects and live coding sessions. Build a portfolio that impresses recruiters.</p>
+        <div class="wab"></div>
+      </div>
+    </div>
+    <div class="cta-block reveal">
+      <h3>Ready to Start Your Journey?</h3>
+      <p>Join hundreds of successful students who transformed their careers with us. Your dream job is just one step away.</p>
+      <button class="btn-white" onclick="gotoS('contact')">Enroll Now ✨</button>
+    </div>
+  </div>
+</section>
+
+<!-- TECHNOLOGIES -->
+<section id="tech">
+  <div class="tech-hd container">
+    <div class="sec-head reveal">
+      <div class="sec-badge">Tech Stack</div>
+      <h2 class="sec-title">Technologies <span class="hl">We Teach</span></h2>
+      <div class="sec-line"></div>
+      <p class="sec-desc">Master the most in-demand technologies and frameworks used by top companies worldwide</p>
+    </div>
+  </div>
+  <div class="cw-outer"><div class="ct ltr">
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/><span>React</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node"/><span>Node.js</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"/><span>Python</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS"/><span>JavaScript</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TS"/><span>TypeScript</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"/><span>Java</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="Mongo"/><span>MongoDB</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"/><span>MySQL</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/><span>React</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node"/><span>Node.js</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"/><span>Python</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS"/><span>JavaScript</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TS"/><span>TypeScript</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"/><span>Java</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="Mongo"/><span>MongoDB</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"/><span>MySQL</span></div>
+  </div></div>
+  <div class="cw-outer"><div class="ct rtl">
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular"/><span>Angular</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue"/><span>Vue.js</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter"/><span>Flutter</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP"/><span>PHP</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain.svg" alt="Laravel"/><span>Laravel</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django"/><span>Django</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"/><span>Docker</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/><span>Git</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular"/><span>Angular</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue"/><span>Vue.js</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter"/><span>Flutter</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP"/><span>PHP</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain.svg" alt="Laravel"/><span>Laravel</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django"/><span>Django</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"/><span>Docker</span></div>
+    <div class="tec"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/><span>Git</span></div>
+  </div></div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-badge">Programs</div>
+      <h2 class="sec-title">Our <span class="hl">Training Programs</span></h2>
+      <div class="sec-line"></div>
+      <p class="sec-desc">Diverse industry-focused programs designed to accelerate your career</p>
+    </div>
+    <div class="pg">
+      <div class="pc reveal d1"><div class="pt"><img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Summer"/><div class="pov" style="background:linear-gradient(135deg,#f97316,#ef4444)"></div><div class="pd">6–8 Weeks</div></div><div class="pb"><h3>Summer Training</h3><p>Intensive summer program with hands-on projects and industry exposure</p><div class="ptags"><span class="ptag">6–8 Weeks</span><span class="ptag">200+ Enrolled</span></div><button class="pbtn" onclick="showT('✅ Redirecting...')">Register Now →</button></div></div>
+      <div class="pc reveal d2"><div class="pt"><img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Winter"/><div class="pov" style="background:linear-gradient(135deg,#3b82f6,#06b6d4)"></div><div class="pd">6–8 Weeks</div></div><div class="pb"><h3>Winter Training</h3><p>Comprehensive winter program focusing on the latest technologies</p><div class="ptags"><span class="ptag">6–8 Weeks</span><span class="ptag">150+ Enrolled</span></div><button class="pbtn" onclick="showT('✅ Redirecting...')">Register Now →</button></div></div>
+      <div class="pc reveal d3"><div class="pt"><img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" alt="Apprentice"/><div class="pov" style="background:linear-gradient(135deg,#8b5cf6,#ec4899)"></div><div class="pd">6 Months</div></div><div class="pb"><h3>Apprenticeship Program</h3><p>Work-integrated learning with real company projects and mentors</p><div class="ptags"><span class="ptag">6 Months</span><span class="ptag">100+ Enrolled</span></div><button class="pbtn" onclick="showT('✅ Redirecting...')">Register Now →</button></div></div>
+      <div class="pc reveal d1"><div class="pt"><img src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif" alt="Full Stack"/><div class="pov" style="background:linear-gradient(135deg,#10b981,#059669)"></div><div class="pd">12 Weeks</div></div><div class="pb"><h3>Full Stack Development</h3><p>Master MERN stack with deployment and DevOps practices</p><div class="ptags"><span class="ptag">12 Weeks</span><span class="ptag">180+ Enrolled</span></div><button class="pbtn" onclick="showT('✅ Redirecting...')">Register Now →</button></div></div>
+      <div class="pc reveal d2"><div class="pt"><img src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" alt="Data"/><div class="pov" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)"></div><div class="pd">10 Weeks</div></div><div class="pb"><h3>Data Science Bootcamp</h3><p>Python, ML, AI and data analytics with real-world datasets</p><div class="ptags"><span class="ptag">10 Weeks</span><span class="ptag">120+ Enrolled</span></div><button class="pbtn" onclick="showT('✅ Redirecting...')">Register Now →</button></div></div>
+      <div class="pc reveal d3"><div class="pt"><img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="Mobile"/><div class="pov" style="background:linear-gradient(135deg,#ec4899,#f43f5e)"></div><div class="pd">8 Weeks</div></div><div class="pb"><h3>Mobile App Development</h3><p>Build Android & iOS apps with React Native and Flutter</p><div class="ptags"><span class="ptag">8 Weeks</span><span class="ptag">90+ Enrolled</span></div><button class="pbtn" onclick="showT('✅ Redirecting...')">Register Now →</button></div></div>
+      <div class="pc reveal d1"><div class="pt"><img src="https://media.giphy.com/media/kH6CqYiquZawmU1HI6/giphy.gif" alt="DevOps"/><div class="pov" style="background:linear-gradient(135deg,#f59e0b,#f97316)"></div><div class="pd">8 Weeks</div></div><div class="pb"><h3>DevOps Engineering</h3><p>CI/CD, Docker, Kubernetes, AWS and cloud deployment</p><div class="ptags"><span class="ptag">8 Weeks</span><span class="ptag">80+ Enrolled</span></div><button class="pbtn" onclick="showT('✅ Redirecting...')">Register Now →</button></div></div>
+      <div class="pc reveal d2"><div class="pt"><img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" alt="UI/UX"/><div class="pov" style="background:linear-gradient(135deg,#14b8a6,#06b6d4)"></div><div class="pd">6 Weeks</div></div><div class="pb"><h3>UI/UX Design</h3><p>Design thinking, Figma, prototyping and user research techniques</p><div class="ptags"><span class="ptag">6 Weeks</span><span class="ptag">70+ Enrolled</span></div><button class="pbtn" onclick="showT('✅ Redirecting...')">Register Now →</button></div></div>
+      <div class="pc reveal d3"><div class="pt"><img src="https://media.giphy.com/media/077i6AULCXc0FKTj9s/giphy.gif" alt="Cyber"/><div class="pov" style="background:linear-gradient(135deg,#ef4444,#f97316)"></div><div class="pd">10 Weeks</div></div><div class="pb"><h3>Cybersecurity Training</h3><p>Ethical hacking, network security and penetration testing</p><div class="ptags"><span class="ptag">10 Weeks</span><span class="ptag">60+ Enrolled</span></div><button class="pbtn" onclick="showT('✅ Redirecting...')">Register Now →</button></div></div>
+    </div>
+    <div class="cta-block reveal">
+      <h3>Can't Find What You're Looking For?</h3>
+      <p>We offer customized training programs tailored to your specific needs. Contact us to discuss your requirements.</p>
+      <button class="btn-white" onclick="gotoS('contact')">Contact Us →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-badge">Got Questions?</div>
+      <h2 class="sec-title">Frequently Asked <span class="hl">Questions</span></h2>
+      <div class="sec-line"></div>
+      <p class="sec-desc">Find answers to common questions about our training programs, certifications, and more</p>
+    </div>
+    <div class="faq-list">
+      <div class="fi2 reveal"><button class="fq" onclick="tFaq(this)"><div class="fqi">❓</div><span class="fqt">What are the prerequisites for joining a training program?</span><span class="farr">⌄</span></button><div class="fb"><div class="fb-inner">Most of our programs are designed for beginners to intermediate learners. Basic computer knowledge is sufficient. For advanced courses like Full Stack Development or Data Science, some programming fundamentals are recommended but not mandatory.</div></div></div>
+      <div class="fi2 reveal d1"><button class="fq" onclick="tFaq(this)"><div class="fqi">❓</div><span class="fqt">Do you provide placement assistance after course completion?</span><span class="farr">⌄</span></button><div class="fb"><div class="fb-inner">Yes! We offer comprehensive placement assistance including resume building, mock interviews, soft skills training, and direct connections with our 100+ hiring partners. Our placement team works closely with students until they secure their desired position.</div></div></div>
+      <div class="fi2 reveal d2"><button class="fq" onclick="tFaq(this)"><div class="fqi">❓</div><span class="fqt">What is the duration and timing of the training programs?</span><span class="farr">⌄</span></button><div class="fb"><div class="fb-inner">Program durations vary from 6 weeks to 6 months. We offer flexible timings including weekday batches (9 AM–5 PM), weekend batches (Saturday–Sunday), and evening batches (6 PM–9 PM).</div></div></div>
+      <div class="fi2 reveal d3"><button class="fq" onclick="tFaq(this)"><div class="fqi">❓</div><span class="fqt">Are the training programs online or offline?</span><span class="farr">⌄</span></button><div class="fb"><div class="fb-inner">We provide both online and offline training options. Our offline classes are conducted at our Gomti Nagar, Lucknow center. Online classes are conducted via live interactive sessions with recorded lectures available for revision.</div></div></div>
+      <div class="fi2 reveal d4"><button class="fq" onclick="tFaq(this)"><div class="fqi">❓</div><span class="fqt">Will I receive a certificate after completing the course?</span><span class="farr">⌄</span></button><div class="fb"><div class="fb-inner">Yes, upon successful completion you'll receive an industry-recognized certificate from The Code Spark, plus additional certifications from our technology partners for specific courses.</div></div></div>
+      <div class="fi2 reveal d5"><button class="fq" onclick="tFaq(this)"><div class="fqi">❓</div><span class="fqt">What is the fee structure and payment options?</span><span class="farr">⌄</span></button><div class="fb"><div class="fb-inner">Our fee structure varies by program. We offer flexible payment options including one-time payment with discounts, EMI options, and installment plans. Early bird and group discounts are also available.</div></div></div>
+      <div class="fi2 reveal"><button class="fq" onclick="tFaq(this)"><div class="fqi">❓</div><span class="fqt">Do you provide hands-on project experience?</span><span class="farr">⌄</span></button><div class="fb"><div class="fb-inner">Absolutely! Every program includes multiple hands-on projects, live industry projects, and a capstone project. Students work on real-world applications and build portfolios that employers value.</div></div></div>
+      <div class="fi2 reveal d1"><button class="fq" onclick="tFaq(this)"><div class="fqi">❓</div><span class="fqt">What is the batch size and student-teacher ratio?</span><span class="farr">⌄</span></button><div class="fb"><div class="fb-inner">We maintain small batch sizes of 15–20 students to ensure personalized attention. Each batch has a dedicated instructor and teaching assistants, maintaining an optimal student-teacher ratio for effective learning.</div></div></div>
+    </div>
+    <div class="cta-block reveal">
+      <h3>Still Have Questions?</h3>
+      <p>Our team is here to help! Get in touch and we'll answer all your queries.</p>
+      <button class="btn-white" onclick="gotoS('contact')">Contact Us Now 👋</button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-badge">Get In Touch</div>
+      <h2 class="sec-title">Let's Start Your <span class="hl">Coding Journey</span></h2>
+      <div class="sec-line"></div>
+      <p class="sec-desc">Have questions? Reach out and our team will get back within 24 hours.</p>
+    </div>
+    <div class="ic-grid">
+      <div class="icard reveal d1"><div class="icicon" style="background:rgba(16,185,129,0.12);border:1px solid rgba(16,185,129,0.2)">📞</div><h3>Call Us</h3><div class="inf">+91 98765 43210</div><div class="sub">Mon–Sat, 9AM–7PM</div></div>
+      <div class="icard reveal d2"><div class="icicon" style="background:rgba(59,130,246,0.12);border:1px solid rgba(59,130,246,0.2)">✉️</div><h3>Email Us</h3><div class="inf">info@thecodespark.com</div><div class="sub">Quick Response</div></div>
+      <div class="icard reveal d3"><div class="icicon" style="background:rgba(255,92,26,0.12);border:1px solid var(--border-o)">📍</div><h3>Visit Us</h3><div class="inf">Gomti Nagar, Lucknow</div><div class="sub">Uttar Pradesh, India</div></div>
+    </div>
+    <div class="cmain">
+      <div class="form-card from-left">
+        <h3>Send Us a Message</h3>
+        <form onsubmit="hForm(event)">
+          <div class="fg"><label>Full Name *</label><input type="text" required placeholder="Enter your name"/></div>
+          <div class="fgr">
+            <div class="fg"><label>Email *</label><input type="email" required placeholder="your@email.com"/></div>
+            <div class="fg"><label>Phone *</label><input type="tel" required placeholder="+91 98765 43210"/></div>
+          </div>
+          <div class="fg"><label>Interested Course *</label>
+            <select required>
+              <option value="">Select a course</option>
+              <option>Dot Net Core Full Stack</option>
+              <option>Java Full Stack</option>
+              <option>MERN Stack</option>
+              <option>PHP Laravel</option>
+              <option>Python Full Stack</option>
+              <option>Data Analytics</option>
+              <option>Android App Development</option>
+              <option>Flutter</option>
+            </select>
+          </div>
+          <div class="fg"><label>Message</label><textarea placeholder="Tell us about your goals..."></textarea></div>
+          <button type="submit" class="sbtn">✉️ Send Message</button>
+        </form>
+        <div class="sof">
+          <h4>Follow Us</h4>
+          <div class="sof-row">
+            <a href="#" class="sob">📘</a><a href="#" class="sob">🐦</a><a href="#" class="sob">📸</a><a href="#" class="sob">💼</a><a href="#" class="sob">▶️</a>
+          </div>
+        </div>
+      </div>
+      <div class="from-right d2">
+        <div class="map-card">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d227748.99973753945!2d80.77769894863283!3d26.848927800000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfd991f32b16b%3A0x93ccba8909978be7!2sGomti%20Nagar%2C%20Lucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+        <div class="wyc reveal">
+          <h3>Why Contact Us?</h3>
+          <div class="wyc-list">
+            <div class="wyci"><div class="wyci-icon">⚡</div>Quick Response within 24 hours</div>
+            <div class="wyci"><div class="wyci-icon">🏆</div>Free Career Counseling Session</div>
+            <div class="wyci"><div class="wyci-icon">🎧</div>Dedicated Support Team</div>
+            <div class="wyci"><div class="wyci-icon">📈</div>Personalized Course Guidance</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="fg2">
+      <div class="fb2">
+        <div class="fbname"><div class="fi3">⚡</div>The Code<span class="sp2"> Spark</span></div>
+        <p>Empowering future developers with industry-focused training and real-world project experience. Your success is our mission.</p>
+        <div class="fsoc"><a href="#">📘</a><a href="#">🐦</a><a href="#">📸</a><a href="#">💼</a><a href="#">▶️</a></div>
+      </div>
+      <div class="fcol">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">› Home</a></li>
+          <li><a href="#about">› About Us</a></li>
+          <li><a href="#programs">› Courses</a></li>
+          <li><a href="#tech">› Technologies</a></li>
+          <li><a href="#contact">› Contact</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4>Popular Courses</h4>
+        <ul>
+          <li><a href="#programs">› Summer Training</a></li>
+          <li><a href="#programs">› Winter Training</a></li>
+          <li><a href="#programs">› Full Stack Dev</a></li>
+          <li><a href="#programs">› Data Science</a></li>
+          <li><a href="#programs">› Mobile App Dev</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4>Contact Us</h4>
+        <div class="fci">📍 <span>Gomti Nagar, Lucknow<br/>Uttar Pradesh, India</span></div>
+        <div class="fci">📞 <a href="tel:+919876543210">+91 98765 43210</a></div>
+        <div class="fci">✉️ <a href="mailto:info@thecodespark.com">info@thecodespark.com</a></div>
+      </div>
+    </div>
+    <div class="freg">
+      <div class="freg-t">Registered & Recognized By</div>
+      <div class="rl">
+        <div class="rlogo"><img src="http://www.unnaticonsultancy.com/img/services/msme.jpg" alt="MSME"/></div>
+        <div class="rlogo"><img src="https://i0.wp.com/www.numel.in/wp-content/uploads/2021/11/Startup-India-Logo1-02.png?ssl=1" alt="Startup India"/></div>
+        <div class="rlogo"><img src="https://c0.uidownload.com/pngpics/2586/447/government-e-marketplace-logo-gem-online-procurement-india-government-marketplace-e-governance-platform-digital-procurement-solutions-public-sector-marketplace-government-agency-branding.png" alt="GeM"/></div>
+      </div>
+    </div>
+    <div class="fbot">
+      <p>© 2024 The Code Spark Pvt. Ltd. All rights reserved.</p>
+      <p>Made with <span class="heart">❤️</span> in Lucknow</p>
+      <div class="flinks"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+    </div>
+  </div>
+</footer>
+
+<a id="wa" href="https://wa.me/919876543210" target="_blank" title="WhatsApp">💬</a>
+<button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
